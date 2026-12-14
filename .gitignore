@@ -1,0 +1,7 @@
+*.olean
+*.olean.*
+*.ilean
+.lake/
+__pycache__/
+example.txt
+.DS_Store
